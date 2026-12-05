@@ -2753,6 +2753,44 @@
   </div>
 
   <div class="portfolio-masonry" id="portfolioGrid">
+    <div class="port-item">
+      <img src="newimg (3).jpeg" alt="Woman speaking at a wedding event">
+    </div>
+    <div class="port-item">
+      <img src="newimg (1).jpeg" alt="Bride in a white wedding outfit beside a lake">
+    </div>
+    <div class="port-item">
+      <img src="slnew (1).jpeg" alt="Bride in a peach and gold wedding outfit">
+    </div>
+    <div class="port-item">
+      <img src="newimg (2).jpg" alt="Bride in red bridal attire posing behind greenery">
+    </div>
+    <div class="port-item">
+      <img src="newimg (4).jpg" alt="Collection of bridal portraits in red attire">
+    </div>
+    <div class="port-item">
+      <img src="newimg (3).jpg" alt="Collection of bridal portraits in red wedding attire">
+    </div>
+    <div class="port-item">
+      <img src="newimg (2).jpeg" alt="Bride in black and gold bridal attire">
+    </div>
+    <div class="port-item">
+      <img src="slnew (2).jpeg" alt="Bride showing her henna at a wedding">
+    </div>
+    <div class="port-item">
+      <img src="newimg (5).jpeg" alt="Intricate henna designs on a bride's hands">
+    </div>
+    <div class="port-item">
+      <img src="newimg (1).jpg" alt="Bride in red bridal attire with a city skyline behind her">
+    </div>
+    <div class="port-item">
+      <img src="newimg (2)-heic.jpg" alt="Bride in dark gold bridal attire">
+    </div>
+    <div class="port-item">
+      <img src="newimg (1)-heic.jpg" alt="Bride and groom posing together in wedding attire">
+    </div>
+  </div>
+<div class="portfolio-masonry" id="portfolioGridOld">
     <div class="port-item" id="portBox0">
       <img src="1.jpeg" alt="Bride in a red embroidered South Asian wedding outfit">
     </div>
@@ -2777,8 +2815,6 @@
     <div class="port-item" id="portBox7">
       <img src="6.jpeg" alt="Bride wearing gold bridal attire and jewelry">
     </div>
-  </div>
-<div class="portfolio-masonry" id="portfolioGrid">
     <div class="port-item" id="portBox0">
       <img src="mb2.jpeg" alt="Bride in an ivory wedding outfit seated outdoors">
     </div>
@@ -3310,7 +3346,7 @@
     var currentIdx = 0;
 
     function buildLightbox() {
-      var items = document.querySelectorAll('#portfolioGrid .port-item');
+      var items = document.querySelectorAll('#portfolioGrid .port-item, #portfolioGridOld .port-item');
       items.forEach(function(item, idx) {
         var image = item.querySelector('img');
         images[idx] = { src: image.src, alt: image.alt };
