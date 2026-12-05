@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signature Face Primer | Aisha Rizvi Artistry</title>
+  <meta name="description" content="Meet the Signature Face Primer by Aisha Rizvi Artistry. Explore the product, see it in motion, and message us for availability.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="canonical" href="https://aisharizvimakeup.com/face-primer.html">
+  <link rel="icon" type="image/jpeg" href="logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Jost:wght@300;400;500&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --gold: #d4b483;
+      --cream: #faf6ef;
+      --deep: #0a0a0a;
+      --charcoal: #111111;
+      --muted: #aaa49a;
+      --line: rgba(212,180,131,.24);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--deep);
+      color: var(--cream);
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+    }
+
+    a { color: inherit; }
+
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 18px clamp(20px, 5vw, 64px);
+      background: rgba(10,10,10,.96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(16px);
+    }
+
+    .brand {
+      color: var(--gold);
+      font-family: 'Cinzel', serif;
+      font-size: 14px;
+      letter-spacing: 3px;
+      line-height: 1.5;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .brand span {
+      display: block;
+      color: var(--muted);
+      font-family: 'Jost', sans-serif;
+      font-size: 8px;
+      letter-spacing: 4px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      color: var(--cream);
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: color .2s ease;
+    }
+
+    .nav-links a:hover { color: var(--gold); }
+
+    .message-link,
+    .message-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 12px 20px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-family: 'Cinzel', serif;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-align: center;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: background .25s ease, color .25s ease;
+    }
+
+    .message-link:hover,
+    .message-button:hover {
+      background: var(--gold);
+      color: var(--deep);
+    }
+
+    main { overflow: hidden; }
+
+    .product-hero {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(320px, .85fr);
+      align-items: center;
+      gap: clamp(40px, 8vw, 112px);
+      min-height: 680px;
+      padding: 84px clamp(24px, 8vw, 120px);
+      background:
+        radial-gradient(ellipse at 75% 45%, rgba(212,180,131,.11), transparent 38%),
+        linear-gradient(140deg, #0a0a0a, #14120e 55%, #0a0a0a);
+    }
+
+    .product-copy { max-width: 600px; }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+      color: var(--gold);
+      font-size: 10px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 34px;
+      height: 1px;
+      background: var(--gold);
+      content: '';
+    }
+
+    h1, h2, p { margin-top: 0; }
+
+    h1 {
+      margin-bottom: 12px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(54px, 7vw, 90px);
+      font-weight: 300;
+      line-height: .96;
+    }
+
+    h1 em {
+      display: block;
+      color: var(--gold);
+      font-weight: 300;
+    }
+
+    .product-name {
+      margin: 24px 0 16px;
+      color: var(--gold);
+      font-family: 'Cinzel', serif;
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .intro {
+      max-width: 480px;
+      margin-bottom: 28px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .details {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 0 0 32px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .details li {
+      padding: 9px 13px;
+      border: 1px solid var(--line);
+      color: var(--cream);
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    .product-visual {
+      position: relative;
+      max-width: 470px;
+      justify-self: center;
+      padding: 12px;
+      border: 1px solid rgba(212,180,131,.38);
+      background: rgba(255,255,255,.035);
+      box-shadow: 0 28px 80px rgba(0,0,0,.4);
+    }
+
+    .product-visual::before {
+      position: absolute;
+      inset: 7px;
+      border: 1px solid rgba(212,180,131,.18);
+      content: '';
+      pointer-events: none;
+    }
+
+    .product-visual img {
+      display: block;
+      width: 100%;
+      max-height: 610px;
+      object-fit: cover;
+    }
+
+    .gallery {
+      padding: 82px clamp(24px, 8vw, 120px) 100px;
+      background: var(--charcoal);
+    }
+
+    .gallery-heading {
+      margin: 0 auto 36px;
+      text-align: center;
+    }
+
+    .gallery-heading .eyebrow { justify-content: center; }
+
+    h2 {
+      margin-bottom: 0;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(38px, 5vw, 56px);
+      font-weight: 300;
+    }
+
+    h2 em { color: var(--gold); font-weight: 300; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .gallery-card {
+      display: grid;
+      min-height: 260px;
+      place-items: center;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #171512;
+    }
+
+    .gallery-card img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      max-height: 500px;
+      object-fit: contain;
+      transition: transform .5s ease;
+    }
+
+    .gallery-card:hover img { transform: scale(1.025); }
+
+    .site-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 26px clamp(20px, 5vw, 64px);
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    .site-footer a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    @media (max-width: 760px) {
+      .site-nav { flex-wrap: wrap; padding: 14px 20px; }
+      .nav-links { order: 3; width: 100%; justify-content: space-between; gap: 12px; }
+      .nav-links a { font-size: 9px; }
+      .message-link { min-height: 40px; padding: 9px 12px; font-size: 9px; letter-spacing: 1px; }
+      .product-hero { grid-template-columns: 1fr; gap: 38px; min-height: 0; padding: 68px 24px; }
+      .product-copy { margin: 0 auto; }
+      .product-visual { width: min(100%, 430px); }
+      .product-visual img { max-height: 520px; }
+      .gallery { padding: 64px 20px 72px; }
+      .gallery-grid { gap: 12px; }
+      .gallery-card { min-height: 180px; }
+      .gallery-card img { max-height: 360px; }
+    }
+
+    @media (max-width: 480px) {
+      .brand { font-size: 11px; letter-spacing: 2px; }
+      .brand span { font-size: 7px; letter-spacing: 2px; }
+      .nav-links { flex-wrap: wrap; justify-content: flex-start; gap: 8px 18px; }
+      .product-hero { padding: 56px 20px; }
+      .eyebrow { font-size: 9px; letter-spacing: 3px; }
+      .intro { font-size: 14px; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .gallery-card { min-height: 220px; }
+      .site-footer { align-items: flex-start; flex-direction: column; }
+    }
+
+    .cinematic-hero {
+      position: relative;
+      display: flex;
+      min-height: min(760px, calc(100svh - 76px));
+      align-items: center;
+      overflow: hidden;
+      background: #100e0b;
+      isolation: isolate;
+    }
+
+    .hero-media,
+    .hero-shade {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero-media {
+      z-index: -2;
+      object-fit: cover;
+    }
+
+    .hero-media-mobile { display: none; }
+
+    .hero-shade {
+      z-index: -1;
+      background:
+        linear-gradient(90deg, rgba(8,7,6,.86) 0%, rgba(8,7,6,.62) 43%, rgba(8,7,6,.12) 100%),
+        linear-gradient(0deg, rgba(8,7,6,.48), transparent 38%);
+    }
+
+    .hero-copy {
+      width: min(700px, 100%);
+      padding: 88px clamp(24px, 9vw, 138px);
+    }
+
+    .hero-kicker,
+    .section-kicker {
+      color: var(--gold);
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .hero-title {
+      margin: 22px 0 18px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(62px, 9vw, 118px);
+      font-weight: 300;
+      line-height: .84;
+    }
+
+    .hero-title em {
+      display: block;
+      margin-top: 12px;
+      color: var(--gold);
+      font-weight: 300;
+    }
+
+    .hero-description {
+      max-width: 410px;
+      margin: 0 0 30px;
+      color: rgba(250,246,239,.78);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-secondary {
+      padding: 13px 10px;
+      color: var(--cream);
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .hero-scroll {
+      position: absolute;
+      right: clamp(22px, 5vw, 70px);
+      bottom: 34px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: rgba(250,246,239,.75);
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .hero-scroll::before {
+      width: 34px;
+      height: 1px;
+      background: var(--gold);
+      content: '';
+    }
+
+    .product-facts {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-bottom: 1px solid var(--line);
+      background: #100f0d;
+    }
+
+    .product-fact {
+      padding: 27px 16px;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .product-fact + .product-fact { border-left: 1px solid var(--line); }
+    .product-fact strong {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--gold);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-weight: 400;
+      letter-spacing: 1px;
+      text-transform: none;
+    }
+
+    .editorial-section {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(320px, 1fr);
+      align-items: center;
+      gap: clamp(40px, 8vw, 112px);
+      padding: 110px clamp(24px, 10vw, 148px);
+      background:
+        radial-gradient(ellipse at 18% 55%, rgba(212,180,131,.08), transparent 35%),
+        var(--deep);
+    }
+
+    .editorial-copy { max-width: 520px; }
+
+    .editorial-title,
+    .section-title {
+      margin: 16px 0 20px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(42px, 5vw, 66px);
+      font-weight: 300;
+      line-height: 1;
+    }
+
+    .editorial-title em,
+    .section-title em { color: var(--gold); font-weight: 300; }
+
+    .editorial-copy p,
+    .section-intro {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 2;
+    }
+
+    .editorial-visual {
+      position: relative;
+      margin: 0;
+      padding: 12px;
+      border: 1px solid rgba(212,180,131,.38);
+      background: rgba(255,255,255,.025);
+    }
+
+    .editorial-visual img {
+      display: block;
+      width: 100%;
+      max-height: 590px;
+      object-fit: cover;
+    }
+
+    .routine-section {
+      padding: 96px clamp(24px, 9vw, 132px) 106px;
+      background: #12110f;
+      text-align: center;
+    }
+
+    .section-heading {
+      max-width: 680px;
+      margin: 0 auto 46px;
+    }
+
+    .section-heading .section-intro { max-width: 560px; margin: 0 auto; }
+
+    .routine-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      max-width: 1100px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .routine-card {
+      min-height: 230px;
+      padding: 30px;
+      border: 1px solid var(--line);
+      background: linear-gradient(145deg, rgba(255,255,255,.035), rgba(255,255,255,.008));
+    }
+
+    .routine-number {
+      color: var(--gold);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 34px;
+    }
+
+    .routine-card h3,
+    .application-step h3 {
+      margin: 17px 0 10px;
+      color: var(--cream);
+      font-family: 'Cinzel', serif;
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .routine-card p,
+    .application-step p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .campaign-section {
+      position: relative;
+      min-height: 540px;
+      display: grid;
+      place-items: center start;
+      overflow: hidden;
+      background: #171410;
+    }
+
+    .campaign-section img,
+    .campaign-overlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .campaign-section img { object-fit: cover; object-position: 78% 68%; opacity: .72; }
+    .campaign-overlay {
+      background:
+        linear-gradient(90deg, rgba(8,7,6,.76), rgba(8,7,6,.48) 48%, rgba(8,7,6,.08)),
+        linear-gradient(0deg, rgba(8,7,6,.42), transparent 70%);
+    }
+    .campaign-copy { position: relative; max-width: 650px; padding: 76px clamp(24px, 8vw, 110px); text-align: left; }
+    .campaign-copy .section-title { font-size: clamp(46px, 6vw, 74px); }
+    .campaign-copy p { margin: 0; color: rgba(250,246,239,.8); font-size: 14px; line-height: 1.9; }
+
+    .product-stills {
+      padding: 100px clamp(20px, 7vw, 100px) 110px;
+      background: var(--charcoal);
+    }
+
+    .stills-heading {
+      max-width: 660px;
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+
+    .stills-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 1320px;
+      margin: 0 auto;
+    }
+
+    .still-card {
+      position: relative;
+      min-height: 250px;
+      margin: 0;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #171512;
+    }
+
+    .still-card:nth-child(3n + 1) { grid-row: span 2; }
+
+    .still-card img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: inherit;
+      object-fit: cover;
+      transition: transform .75s cubic-bezier(.2,.7,.2,1), filter .5s ease;
+    }
+
+    .still-card:hover img { transform: scale(1.055); filter: brightness(1.07); }
+
+    .application-section {
+      display: grid;
+      grid-template-columns: minmax(250px, .75fr) minmax(0, 1.25fr);
+      gap: clamp(42px, 9vw, 130px);
+      padding: 104px clamp(24px, 10vw, 148px);
+      background: var(--deep);
+    }
+
+    .application-section .section-title { margin-bottom: 14px; }
+    .application-list { display: grid; grid-template-columns: 1fr; }
+    .application-step {
+      display: grid;
+      grid-template-columns: 54px 1fr;
+      gap: 18px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .application-step:first-child { padding-top: 0; }
+    .application-step .routine-number { font-size: 28px; }
+    .application-step h3 { margin: 4px 0 7px; }
+
+    .faq-section {
+      padding: 90px 24px;
+      background: #12110f;
+    }
+
+    .faq-list { max-width: 820px; margin: 38px auto 0; }
+    .faq-list details { border-bottom: 1px solid var(--line); }
+    .faq-list summary {
+      padding: 20px 36px 20px 0;
+      color: var(--cream);
+      cursor: pointer;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 23px;
+      list-style: none;
+    }
+
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after { float: right; color: var(--gold); content: '+'; }
+    .faq-list details[open] summary::after { content: '−'; }
+    .faq-list details p { max-width: 680px; padding: 0 0 18px; color: var(--muted); font-size: 13px; line-height: 1.9; }
+
+    .closing-cta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      padding: 52px clamp(24px, 9vw, 130px);
+      background: linear-gradient(110deg, #211c14, #100f0d 68%);
+      border-top: 1px solid var(--line);
+    }
+
+    .closing-cta h2 {
+      margin: 0 0 8px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 300;
+    }
+
+    .closing-cta p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+
+    .motion-ready .reveal {
+      opacity: 0;
+      transform: translateY(28px) scale(.99);
+      filter: blur(4px);
+      transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1), filter .8s ease;
+    }
+
+    .motion-ready .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+    }
+
+    .routine-grid .routine-card:nth-child(2),
+    .application-list .application-step:nth-child(2),
+    .product-facts .product-fact:nth-child(2),
+    .stills-grid .still-card:nth-child(4n + 2) { transition-delay: .1s; }
+
+    .routine-grid .routine-card:nth-child(3),
+    .application-list .application-step:nth-child(3),
+    .product-facts .product-fact:nth-child(3),
+    .stills-grid .still-card:nth-child(4n + 3) { transition-delay: .2s; }
+
+    .stills-grid .still-card:nth-child(4n + 4) { transition-delay: .3s; }
+
+    .motion-ready .still-card.reveal img {
+      transform: scale(1.06);
+      transition: transform 1s cubic-bezier(.2,.7,.2,1), filter .5s ease;
+    }
+
+    .motion-ready .still-card.reveal.is-visible img { transform: scale(1); }
+    .motion-ready .still-card.reveal.is-visible:hover img { transform: scale(1.055); }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+      .motion-ready .reveal { opacity: 1; transform: none; filter: none; }
+    }
+
+    @media (max-width: 760px) {
+      .cinematic-hero { min-height: min(780px, calc(100svh - 112px)); }
+      .hero-media-desktop { display: none; }
+      .hero-media-mobile { display: block; }
+      .hero-media { object-position: center; }
+      .hero-shade { background: linear-gradient(90deg, rgba(8,7,6,.72), rgba(8,7,6,.38)), linear-gradient(0deg, rgba(8,7,6,.62), rgba(8,7,6,.24)); }
+      .hero-copy { align-self: end; padding: 80px 26px 104px; }
+      .hero-title { font-size: clamp(60px, 13vw, 88px); }
+      .hero-description { max-width: 360px; font-size: 14px; }
+      .hero-scroll { right: 24px; bottom: 24px; }
+      .product-fact { padding: 20px 8px; font-size: 8px; letter-spacing: 1px; }
+      .product-fact strong { font-size: 21px; }
+      .editorial-section { grid-template-columns: 1fr; gap: 34px; padding: 76px 24px; }
+      .editorial-visual { width: min(100%, 520px); margin: 0 auto; }
+      .routine-section { padding: 76px 20px; }
+      .routine-grid { grid-template-columns: 1fr; }
+      .routine-card { min-height: 0; padding: 24px; }
+      .campaign-section { min-height: 430px; }
+      .campaign-section img { object-position: 76% center; }
+      .campaign-overlay { background: linear-gradient(90deg, rgba(8,7,6,.76), rgba(8,7,6,.38)), linear-gradient(0deg, rgba(8,7,6,.48), rgba(8,7,6,.12)); }
+      .campaign-copy { max-width: 100%; padding: 58px 24px; }
+      .product-stills { padding: 76px 16px; }
+      .stills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .still-card { min-height: 210px; }
+      .still-card:nth-child(3n + 1) { grid-row: auto; }
+      .still-card:nth-child(4n + 1) { grid-row: span 2; }
+      .application-section { grid-template-columns: 1fr; gap: 34px; padding: 76px 24px; }
+      .closing-cta { align-items: flex-start; flex-direction: column; padding: 42px 24px; }
+    }
+
+    @media (max-width: 420px) {
+      .product-fact { font-size: 7px; letter-spacing: .5px; }
+      .product-fact strong { font-size: 19px; }
+      .stills-grid { gap: 8px; }
+      .still-card { min-height: 170px; }
+      .hero-copy { padding-right: 20px; padding-left: 20px; }
+      .hero-actions { align-items: stretch; flex-direction: column; }
+      .hero-secondary { align-self: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-nav">
+    <a class="brand" href="/index.html">
+      Aisha Rizvi Artistry
+      <span>Luxury Bridal &amp; Event Makeup</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="/index.html">Home</a>
+      <a href="/portfolio.html">Portfolio</a>
+      <a href="#product-story">The Primer</a>
+      <a href="#product-gallery">Gallery</a>
+    </nav>
+    <a class="message-link" href="https://wa.me/16314081708?text=Hi%20Aisha%2C%20I%27m%20interested%20in%20the%20Signature%20Face%20Primer.%20Is%20it%20available%3F" target="_blank" rel="noopener noreferrer">Ask about the primer</a>
+  </header>
+
+  <main>
+    <section class="cinematic-hero" aria-labelledby="product-title">
+      <video class="hero-media hero-media-desktop" autoplay muted loop playsinline preload="metadata" poster="Products%20img/Tube_and_carton_on_background_5dba59c6.jpg" aria-hidden="true">
+        <source src="Products%20img/face-primer-media/hero-desktop.mp4" type="video/mp4">
+      </video>
+      <video class="hero-media hero-media-mobile" autoplay muted loop playsinline preload="metadata" poster="Products%20img/Tube_and_carton_on_background_5dba59c6.jpg" aria-hidden="true">
+        <source src="Products%20img/face-primer-media/hero-mobile.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade"></div>
+      <div class="hero-copy reveal">
+        <p class="hero-kicker">Signature Beauty by Aisha</p>
+        <h1 class="hero-title" id="product-title">The art of<em>a flawless base</em></h1>
+        <p class="hero-description">Meet the finishing touch to your prep ritual: a signature face primer created to prep, smooth and hydrate before makeup.</p>
+        <div class="hero-actions">
+          <a class="message-button" href="https://wa.me/16314081708?text=Hi%20Aisha%2C%20I%27m%20interested%20in%20the%20Signature%20Face%20Primer.%20Is%20it%20available%3F" target="_blank" rel="noopener noreferrer">Ask about availability</a>
+          <a class="hero-secondary" href="#product-story">Discover the primer</a>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#product-story">Scroll to explore</a>
+    </section>
+
+    <div class="product-facts" aria-label="Product highlights">
+      <div class="product-fact reveal"><strong>30 ml</strong>1.05 fl oz</div>
+      <div class="product-fact reveal"><strong>Made in Italy</strong>Signature Beauty</div>
+      <div class="product-fact reveal"><strong>Prep · Smooth · Hydrate</strong>Your first makeup step</div>
+    </div>
+
+    <section class="editorial-section" id="product-story" aria-labelledby="story-title">
+      <div class="editorial-copy reveal">
+        <p class="section-kicker">Your makeup, thoughtfully prepped</p>
+        <h2 class="editorial-title" id="story-title">A softer start.<br><em>A smoother-looking finish.</em></h2>
+        <p>Every beautiful makeup look begins with the prep underneath. Signature Face Primer is designed to help create a smooth-feeling canvas and a comfortable, hydrated start before foundation or your favourite base products.</p>
+        <p>Keep it simple: apply a small amount after skincare, let it settle, then continue with your usual makeup routine. It is an easy first step for everyday polish and special-occasion glam alike.</p>
+      </div>
+      <figure class="editorial-visual reveal">
+        <img src="Products%20img/Cosmetic_tube_on_linen_surface_bcb58177.jpg" alt="Signature Beauty by Aisha primer styled on a linen surface" loading="lazy">
+      </figure>
+    </section>
+
+    <section class="routine-section" aria-labelledby="routine-title">
+      <div class="section-heading reveal">
+        <p class="section-kicker">The first step in your ritual</p>
+        <h2 class="section-title" id="routine-title">Prep, smooth, <em>then glow.</em></h2>
+        <p class="section-intro">A little intention before makeup goes a long way. Make primer the simple bridge between your skincare and your finished look.</p>
+      </div>
+      <div class="routine-grid">
+        <article class="routine-card reveal">
+          <span class="routine-number">01</span>
+          <h3>Prep your skin</h3>
+          <p>Begin with clean, moisturized skin and give your skincare a moment to settle.</p>
+        </article>
+        <article class="routine-card reveal">
+          <span class="routine-number">02</span>
+          <h3>Smooth on primer</h3>
+          <p>Apply a small amount across the areas where you want a smooth-feeling makeup base.</p>
+        </article>
+        <article class="routine-card reveal">
+          <span class="routine-number">03</span>
+          <h3>Finish your look</h3>
+          <p>Once the primer has settled, continue with foundation or the rest of your makeup routine.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="campaign-section" aria-label="Signature Face Primer product feature">
+      <img src="Products%20img/Cosmetic_tube_and_carton_arrange%E2%80%A6_a28a7547_2K.jpg" alt="" loading="lazy">
+      <div class="campaign-overlay"></div>
+      <div class="campaign-copy reveal">
+        <p class="section-kicker">Made for your beauty ritual</p>
+        <h2 class="section-title">A little prep.<br><em>A lovely difference.</em></h2>
+        <p>From your everyday routine to the moments you want your makeup to feel extra special, start with the Signature Face Primer.</p>
+      </div>
+    </section>
+
+    <section class="product-stills" id="product-gallery" aria-labelledby="gallery-title">
+      <div class="stills-heading reveal">
+        <p class="section-kicker">A closer look</p>
+        <h2 class="section-title" id="gallery-title">Meet your new <em>makeup essential.</em></h2>
+        <p class="section-intro">Explore the Signature Beauty by Aisha Face Primer from every angle.</p>
+      </div>
+      <div class="stills-grid">
+        <figure class="still-card reveal"><img src="Products%20img/Cosmetic_tube_on_linen_surface_bcb58177.jpg" alt="Signature primer styled on a linen surface" loading="lazy"></figure>
+        <figure class="still-card reveal"><img src="Products%20img/Cosmetic_tube_on_linen_surface_f324714f.jpg" alt="Primer product still life on linen" loading="lazy"></figure>
+        <figure class="still-card reveal"><img src="Products%20img/Tube_and_carton_on_background_5dba59c6.jpg" alt="Primer tube and carton arranged on a studio background" loading="lazy"></figure>
+        <figure class="still-card reveal"><img src="Products%20img/Black_cosmetic_tube_close-up_b9de5194.jpg" alt="Close-up of the black primer tube" loading="lazy"></figure>
+        <figure class="still-card reveal"><img src="Products%20img/Black_cosmetic_tube_close-up_4b6da6fe.jpg" alt="Close-up product photo of the black primer tube" loading="lazy"></figure>
+        <figure class="still-card reveal"><img src="Products%20img/Black_squeeze_tube_on_marble_cc20cdf7.jpg" alt="Black primer tube styled on a marble surface" loading="lazy"></figure>
+        <figure class="still-card reveal"><img src="Products%20img/Black_tube_on_ivory_background_51a9e306.jpg" alt="Black primer tube against an ivory background" loading="lazy"></figure>
+        <figure class="still-card reveal"><img src="Products%20img/Tube_and_carton_in_studio_fca603fc.jpg" alt="Primer tube and carton photographed in the studio" loading="lazy"></figure>
+        <figure class="still-card reveal"><img src="Products%20img/Cosmetic_tube_and_carton_arrange%E2%80%A6_a28a7547.jpg" alt="Primer tube and carton arranged for a product photograph" loading="lazy"></figure>
+        <figure class="still-card reveal"><img src="Products%20img/Cosmetic_tube_and_carton_arrange%E2%80%A6_a28a7547_2K.jpg" alt="High-resolution product photo of the primer tube and carton" loading="lazy"></figure>
+        <figure class="still-card reveal"><img src="Products%20img/Cosmetic_tube_on_linen_surface_bcb58177%20%281%29.jpg" alt="Alternate linen-surface photo of the Signature Face Primer" loading="lazy"></figure>
+        <figure class="still-card reveal"><img src="Products%20img/Glossy_black_tube_product_photog%E2%80%A6_9f3908c9.jpg" alt="Glossy black Signature Face Primer product photo" loading="lazy"></figure>
+        <figure class="still-card reveal"><img src="Products%20img/Glossy_black_tube_product_photog%E2%80%A6_d1e73c7e.jpg" alt="Second glossy product photo of the black primer tube" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section class="application-section" id="how-to-use" aria-labelledby="application-title">
+      <div class="reveal">
+        <p class="section-kicker">A simple routine</p>
+        <h2 class="section-title" id="application-title">How to <em>apply.</em></h2>
+        <p class="section-intro">Use it as the first step in your makeup prep, following your usual skincare.</p>
+      </div>
+      <div class="application-list">
+        <article class="application-step reveal">
+          <span class="routine-number">01</span>
+          <div><h3>Start with skincare</h3><p>Cleanse and moisturize as you normally would. Allow your skincare to absorb before applying primer.</p></div>
+        </article>
+        <article class="application-step reveal">
+          <span class="routine-number">02</span>
+          <div><h3>Apply a small amount</h3><p>Gently smooth primer over the face, focusing on the areas where you want your makeup base to feel smooth.</p></div>
+        </article>
+        <article class="application-step reveal">
+          <span class="routine-number">03</span>
+          <div><h3>Let it settle</h3><p>Give the primer a moment to settle, then continue with your foundation and makeup as usual.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faq-title">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Good to know</p>
+        <h2 class="section-title" id="faq-title">A few <em>quick answers.</em></h2>
+      </div>
+      <div class="faq-list">
+        <details class="reveal">
+          <summary>When should I apply the primer?</summary>
+          <p>Apply it after your skincare has settled and before foundation or the rest of your makeup.</p>
+        </details>
+        <details class="reveal">
+          <summary>How can I ask about availability?</summary>
+          <p>Send Aisha a message using the WhatsApp button on this page to ask about current availability and ordering.</p>
+        </details>
+        <details class="reveal">
+          <summary>What size is the product?</summary>
+          <p>The Signature Face Primer is 30 ml / 1.05 fl oz and made in Italy.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="closing-cta reveal">
+      <div>
+        <h2>Make room in your routine.</h2>
+        <p>Message Aisha Rizvi Artistry to ask about the Signature Face Primer.</p>
+      </div>
+      <a class="message-button" href="https://wa.me/16314081708?text=Hi%20Aisha%2C%20I%27m%20interested%20in%20the%20Signature%20Face%20Primer.%20Is%20it%20available%3F" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+    </section>
+  </main>
+
+  <footer class="site-footer reveal">
+    <span>© 2026 Aisha Rizvi Artistry</span>
+    <a href="mailto:Hello@aisharizvimakeup.com">Contact Aisha Rizvi Artistry</a>
+  </footer>
+  <script>
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.body.classList.add('motion-ready');
+      const revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach(element => revealObserver.observe(element));
+    }
+  </script>
+</body>
+</html>
