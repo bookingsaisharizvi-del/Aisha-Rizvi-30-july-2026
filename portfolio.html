@@ -1042,6 +1042,48 @@
   .port-item:hover img {
     transform: scale(1.04);
   }
+  .port-overlay {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    padding: 48px 18px 18px;
+    background: linear-gradient(to top, rgba(13,11,8,0.92) 0%, rgba(13,11,8,0.62) 45%, transparent 100%);
+    text-align: center;
+    pointer-events: none;
+  }
+  .port-category {
+    margin-bottom: 5px;
+    color: var(--gold);
+    font-family: 'Jost', sans-serif;
+    font-size: 8px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    opacity: 0.92;
+  }
+  .port-title {
+    color: var(--cream);
+    font-family: 'Cinzel', 'Cormorant Garamond', serif;
+    font-size: clamp(16px, 1.55vw, 22px);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 0 2px 14px rgba(0,0,0,0.55);
+  }
+  .port-item:hover .port-overlay {
+    background: linear-gradient(to top, rgba(13,11,8,0.96) 0%, rgba(13,11,8,0.7) 48%, transparent 100%);
+  }
+  .port-item:hover .port-title {
+    color: var(--gold-light);
+  }
+  @media (max-width: 640px) {
+    .port-overlay { padding: 38px 10px 12px; }
+    .port-category { font-size: 7px; letter-spacing: 2px; }
+    .port-title { font-size: 14px; }
+  }
 
   /* Lightbox */
   .port-lightbox {
@@ -3345,6 +3387,52 @@
     var images = [];
     var currentIdx = 0;
 
+    function buildPortfolioTitles() {
+      var imageTitles = {
+        'newimg (3).jpeg':  { category: 'Bridal Story', title: 'The Celebration' },
+        'newimg (1).jpeg':  { category: 'Lakeside Bridal', title: 'Love in the Stillness' },
+        'slnew (1).jpeg':   { category: 'Mehndi Muse', title: 'Sunlit Heritage' },
+        'newimg (2).jpg':   { category: 'Baraat Glam', title: 'Scarlet Vows' },
+        'newimg (4).jpg':   { category: 'Bridal Portraits', title: 'Her Royal Moment' },
+        'newimg (3).jpg':   { category: 'Signature Bridal', title: 'Regal in Red' },
+        'newimg (2).jpeg':  { category: 'Evening Glam', title: 'Midnight Royalty' },
+        'slnew (2).jpeg':   { category: 'Mehndi Stories', title: 'Mehndi Whispers' },
+        'newimg (5).jpeg':  { category: 'Bridal Details', title: 'Art in Every Detail' },
+        'newimg (1).jpg':   { category: 'Urban Wedding', title: 'City of Forever' },
+        'newimg (2)-heic.jpg': { category: 'Luxe Bridal', title: 'Golden Reverie' },
+        'newimg (1)-heic.jpg': { category: 'Couple Portrait', title: 'Two Hearts, One Promise' },
+        '1.jpeg': { category: 'South Asian Bridal', title: 'A Royal Beginning' },
+        '4.jpeg': { category: 'Celebration Portrait', title: 'Joyful Forever' },
+        '2.jpeg': { category: 'Bridal Elegance', title: 'Dreams in Blue' },
+        '8.jpeg': { category: 'Makeup Mastery', title: 'The Final Touch' },
+        '3.jpeg': { category: 'Pastel Bridal', title: 'Soft as a Promise' },
+        '7.jpeg': { category: 'Bridal Party', title: 'Love, Laughter & Legacy' },
+        '5.jpeg': { category: 'Silver Bridal', title: 'Moonlit Majesty' },
+        '6.jpeg': { category: 'Golden Bride', title: 'Gilded Dreams' },
+        'mb2.jpeg': { category: 'Classic Bridal', title: 'Quiet Elegance' },
+        'mb3.jpeg': { category: 'Bridal Glow', title: 'Wrapped in Sunshine' },
+        'mb4.jpeg': { category: 'Heirloom Bridal', title: 'Veiled in Gold' },
+        '/n (1).jpeg': { category: 'Mehndi Radiance', title: 'A Celebration in Coral' },
+        '/n (2).jpeg': { category: 'Wedding Together', title: 'Our Forever Family' },
+        '/n (3).jpeg': { category: 'Artist at Work', title: 'Beauty, Brush by Brush' },
+        '/n (4).jpeg': { category: 'Festive Bridal', title: 'Peachy Promises' },
+        '/n (5).jpeg': { category: 'Modern Romance', title: 'Whispered I Dos' }
+      };
+
+      document.querySelectorAll('#portfolioGrid .port-item, #portfolioGridOld .port-item').forEach(function(item) {
+        if (item.querySelector('.port-overlay')) return;
+        var image = item.querySelector('img');
+        var source = image ? image.getAttribute('src') : '';
+        var rule = imageTitles[source] || { category: 'Luxury Makeup', title: 'Beautifully You' };
+        var overlay = document.createElement('div');
+        overlay.className = 'port-overlay';
+        overlay.innerHTML =
+          '<div class="port-category">' + rule.category + '</div>' +
+          '<div class="port-title">' + rule.title + '</div>';
+        item.appendChild(overlay);
+      });
+    }
+
     function buildLightbox() {
       var items = document.querySelectorAll('#portfolioGrid .port-item, #portfolioGridOld .port-item');
       items.forEach(function(item, idx) {
@@ -3394,7 +3482,10 @@
       if (e.key === 'ArrowRight') navigate(1);
     });
 
-    document.addEventListener('DOMContentLoaded', buildLightbox);
+    document.addEventListener('DOMContentLoaded', function() {
+      buildPortfolioTitles();
+      buildLightbox();
+    });
   })();
 
   // ── CALENDAR ──
@@ -3782,8 +3873,14 @@
   function handlePortfolioUpload(event) {
     var files = Array.from(event.target.files);
     var grid  = document.getElementById('portfolioGrid');
-    var cats  = ['bridal','events','editorial','bridal','events'];
-    var labels= ['Bridal','Events','Editorial','Bridal','Events'];
+    var cats  = ['Bridal','Celebration','Editorial','Bridal','Party'];
+    var labels = [
+      'A Moment of Forever',
+      'Wrapped in Celebration',
+      'Beauty Beyond the Lens',
+      'The Bride’s Story',
+      'Made for the Moment'
+    ];
     files.forEach(function(file, i) {
       var reader = new FileReader();
       reader.onload = function(e) {
@@ -3798,10 +3895,10 @@
         overlay.className = 'port-overlay';
         var cat = document.createElement('div');
         cat.className = 'port-category';
-        cat.textContent = labels[i % labels.length];
+        cat.textContent = cats[i % cats.length];
         var title = document.createElement('div');
         title.className = 'port-title';
-        title.textContent = 'My Work';
+        title.textContent = labels[i % labels.length];
         overlay.appendChild(cat);
         overlay.appendChild(title);
         item.appendChild(img);
